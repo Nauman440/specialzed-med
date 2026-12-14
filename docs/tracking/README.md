@@ -59,7 +59,7 @@ Microsoft Clarity (project `wmiipls6xb`) and GTM (`GTM-T2JLQJ7R`) load from `js/
 The import adds:
 
 - 2 tags:
-  - **GA4 Event - Site engagement**, whose event name is the dataLayer event;
+  - **GA4 Event - Site engagement** (its GA4 event name is the dataLayer event name);
   - **GA4 Event - generate_lead**.
 - 2 custom-event triggers.
 - 18 dataLayer variables (`DLV - …`).
