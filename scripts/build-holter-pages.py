@@ -158,7 +158,7 @@ PAGES = [
         "tone": "light",
         "alt": "Patient at home wearing an S-Patch ECG monitor with two connected electrode discs.",
         "lead": "Specialized Medical provides long-term Holter monitoring for more than 48 hours through 7 days, as "
-                "prescribed. The wearable acts as a continuous heart monitor, recording an ECG while the patient "
+                "prescribed. The wearable acts as a long-term continuous heart monitor, recording an ECG while the patient "
                 "goes about daily activities. On connected studies, our team can check test status and help resolve "
                 "technical issues during wear. The ordering clinician receives the clinical findings in a final "
                 "report.",
@@ -269,8 +269,8 @@ PAGES = [
         "report_h2": 'What an 8–14 Day Holter <span class="landing-h2__accent">Report Can Show</span>',
         "report_id": "holter-8-14-report-heading",
         "report": [
-            "The final report can summarize rate and rhythm over the interpretable ECG, provide representative ECG "
-            "strips, and show how logged symptoms line up with the recording. When reported, rhythm burden is the "
+            "With an extended cardiac Holter monitor, the final report can summarize rate and rhythm over the "
+            "interpretable ECG, provide representative ECG strips, and show how logged symptoms line up with the recording. When reported, rhythm burden is the "
             "portion of usable recording time spent in a specified rhythm. The ordering clinician reviews the "
             "findings alongside the patient’s clinical history." + cite(5, AHA_HOLTER),
         ],
@@ -285,7 +285,8 @@ PAGES = [
         "faq_h2": 'Questions About 8–14 Day Extended <span class="landing-h2__accent">Holter Monitoring</span>',
         "faqs": [
             ("What does an extended Holter monitor record over 8 to 14 days?",
-             "It records the heart’s electrical activity as an ECG throughout the prescribed wear period. Patients "
+             "An extended Holter heart monitor records the heart’s electrical activity as an ECG throughout the "
+             "prescribed wear period. Patients "
              "can log symptoms when they occur, and the ordering clinician can compare those times with the "
              "available ECG."),
             ("Can an extended-wear Holter monitor be worn for 14 days?",

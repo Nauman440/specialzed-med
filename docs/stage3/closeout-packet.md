@@ -342,3 +342,24 @@ preview, publish, mark `generate_lead` as a key event, and save DebugView proof.
 - The homepage was kept as the read-only baseline (no title, H1 or keyword changes); only the shared footer
   links and the hero overlay's accessibility were updated.
 - VideoObject schema was not added: the videos have no published upload dates, which the markup requires.
+
+## 13. Keyword gap additions (December 14)
+
+Seven target phrases missing from the approved copy were added as short, natural mentions:
+
+| Phrase | Page | Where |
+|---|---|---|
+| long-term continuous heart monitor | 7-day Holter | Opening paragraph |
+| extended cardiac Holter monitor | 8–14 day Holter | Final report section |
+| extended Holter heart monitor | 8–14 day Holter | First FAQ answer (visible and FAQPage) |
+| MCT cardiac monitor | MCT | Devices and wireless transmission paragraph |
+| wireless telemetry heart monitor | MCT | Devices and wireless transmission paragraph |
+| telemetry heart monitor | MCT | Definition paragraph |
+| MCT heart monitor | MCT | "How long can a patient wear an MCT monitor?" answer (visible and FAQPage) |
+
+These phrases were left out on purpose:
+
+- **Covered by natural wording already on the page:** "event monitor heart" and "event monitor for heart" (as "heart event monitor" and "event monitor for the heart"), and "holter monitor extended".
+- **Fitness or vague searches with the wrong audience:** "heart rate monitor continuous", "heart rate continuous monitor" and "long term monitoring".
+- **Unusual wording with little value:** "cardio event monitor".
+- **Homepage on hold:** "advanced cardiac monitoring" stays in the homepage title only, because the client asked to keep the homepage unchanged in this round.
