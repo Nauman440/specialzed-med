@@ -6,3 +6,6 @@ node_modules/
 
 # Production build output (npm run build:production)
 dist-production/
+
+# Production upload zips (built locally, sent separately)
+releases/
