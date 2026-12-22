@@ -1,0 +1,137 @@
+Page,Kind,src/href,Position,Render-blocking
+24-48 Hour Holter,script,/js/landing-lite.js?v=b77703e9e0,body,no
+24-48 Hour Holter,script,/js/analytics.js?v=12e5dbd6ec,body,no
+24-48 Hour Holter,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+24-48 Hour Holter,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+24-48 Hour Holter,stylesheet,/css/global.css?v=1bad96baac,head,YES
+24-48 Hour Holter,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+24-48 Hour Holter,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+24-48 Hour Holter,stylesheet,/css/faq.css?v=3e12437187,head,YES
+24-48 Hour Holter,stylesheet,/css/landing-holter.css?v=f11ba32ca9,head,YES
+Long-Term Holter Through 7 Days,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Long-Term Holter Through 7 Days,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Long-Term Holter Through 7 Days,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Long-Term Holter Through 7 Days,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Long-Term Holter Through 7 Days,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Long-Term Holter Through 7 Days,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Long-Term Holter Through 7 Days,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Long-Term Holter Through 7 Days,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Long-Term Holter Through 7 Days,stylesheet,/css/landing-holter.css?v=f11ba32ca9,head,YES
+8-14 Day Extended Holter,script,/js/landing-lite.js?v=b77703e9e0,body,no
+8-14 Day Extended Holter,script,/js/analytics.js?v=12e5dbd6ec,body,no
+8-14 Day Extended Holter,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+8-14 Day Extended Holter,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+8-14 Day Extended Holter,stylesheet,/css/global.css?v=1bad96baac,head,YES
+8-14 Day Extended Holter,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+8-14 Day Extended Holter,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+8-14 Day Extended Holter,stylesheet,/css/faq.css?v=3e12437187,head,YES
+8-14 Day Extended Holter,stylesheet,/css/landing-holter.css?v=f11ba32ca9,head,YES
+Cardiac Event Monitoring,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Cardiac Event Monitoring,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Cardiac Event Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Cardiac Event Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Cardiac Event Monitoring,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Cardiac Event Monitoring,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Cardiac Event Monitoring,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Cardiac Event Monitoring,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Cardiac Event Monitoring,stylesheet,/css/landing-event.css?v=938be8634c,head,YES
+Mobile Cardiac Telemetry,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Mobile Cardiac Telemetry,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Mobile Cardiac Telemetry,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Mobile Cardiac Telemetry,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Mobile Cardiac Telemetry,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Mobile Cardiac Telemetry,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Mobile Cardiac Telemetry,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Mobile Cardiac Telemetry,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Post-TAVR Cardiac Monitoring,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Post-TAVR Cardiac Monitoring,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Post-TAVR Cardiac Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Post-TAVR Cardiac Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Post-TAVR Cardiac Monitoring,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Post-TAVR Cardiac Monitoring,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Post-TAVR Cardiac Monitoring,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Post-TAVR Cardiac Monitoring,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Post-TAVR Cardiac Monitoring,stylesheet,/css/landing-post-tavr.css?v=71f098b089,head,YES
+Cardiac Monitoring Services,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Cardiac Monitoring Services,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Cardiac Monitoring Services,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Cardiac Monitoring Services,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Cardiac Monitoring Services,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Cardiac Monitoring Services,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Cardiac Monitoring Services,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Cardiac Monitoring Services,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Cardiac Monitoring Services,stylesheet,/css/landing-pkg.css?v=c080a12784,head,YES
+Ambulatory Cardiac Monitoring,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Ambulatory Cardiac Monitoring,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Ambulatory Cardiac Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Ambulatory Cardiac Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Ambulatory Cardiac Monitoring,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Ambulatory Cardiac Monitoring,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Ambulatory Cardiac Monitoring,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Ambulatory Cardiac Monitoring,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Ambulatory Cardiac Monitoring,stylesheet,/css/landing-pkg.css?v=c080a12784,head,YES
+S-Patch Wearable ECG Monitor,script,/js/landing-lite.js?v=b77703e9e0,body,no
+S-Patch Wearable ECG Monitor,script,/js/analytics.js?v=12e5dbd6ec,body,no
+S-Patch Wearable ECG Monitor,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+S-Patch Wearable ECG Monitor,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+S-Patch Wearable ECG Monitor,stylesheet,/css/global.css?v=1bad96baac,head,YES
+S-Patch Wearable ECG Monitor,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+S-Patch Wearable ECG Monitor,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+S-Patch Wearable ECG Monitor,stylesheet,/css/faq.css?v=3e12437187,head,YES
+S-Patch Wearable ECG Monitor,stylesheet,/css/landing-spatch.css?v=a70c9f1f6e,head,YES
+Cardiology Practice Monitoring,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Cardiology Practice Monitoring,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Cardiology Practice Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Cardiology Practice Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Cardiology Practice Monitoring,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Cardiology Practice Monitoring,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Cardiology Practice Monitoring,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Cardiology Practice Monitoring,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Cardiology Practice Monitoring,stylesheet,/css/landing-pkg.css?v=c080a12784,head,YES
+Live ECG Monitoring,script,/js/landing-lite.js?v=b77703e9e0,body,no
+Live ECG Monitoring,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Live ECG Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,no
+Live ECG Monitoring,stylesheet,https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap,head,YES
+Live ECG Monitoring,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Live ECG Monitoring,stylesheet,/css/chrome.css?v=d3b6c61ba8,head,YES
+Live ECG Monitoring,stylesheet,/css/landing-mct.css?v=c1a6e6070a,head,YES
+Live ECG Monitoring,stylesheet,/css/faq.css?v=3e12437187,head,YES
+Live ECG Monitoring,stylesheet,/css/landing-pkg.css?v=c080a12784,head,YES
+Services hub,script,js/analytics.js?v=12e5dbd6ec,body,no
+Services hub,script,js/main.js?v=10d93c7ba6,body,no
+Services hub,script,js/services-report-carousel.js?v=49c97a69aa,body,no
+Services hub,stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,YES
+Services hub,stylesheet,css/global.css?v=1bad96baac,head,YES
+Services hub,stylesheet,css/home.css?v=290f61413a,head,YES
+Services hub,stylesheet,css/services.css?v=a06817d810,head,YES
+FAQ,script,js/analytics.js?v=12e5dbd6ec,body,no
+FAQ,script,js/main.js?v=10d93c7ba6,body,no
+FAQ,stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,YES
+FAQ,stylesheet,css/global.css?v=1bad96baac,head,YES
+FAQ,stylesheet,css/home.css?v=290f61413a,head,YES
+FAQ,stylesheet,css/faq.css?v=3e12437187,head,YES
+Equipment,script,/js/analytics.js?v=12e5dbd6ec,body,no
+Equipment,script,/js/main.js?v=10d93c7ba6,body,no
+Equipment,stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,YES
+Equipment,stylesheet,/css/global.css?v=1bad96baac,head,YES
+Equipment,stylesheet,/css/home.css?v=290f61413a,head,YES
+Equipment,stylesheet,/css/services.css?v=a06817d810,head,YES
+Equipment,stylesheet,/css/equipment.css?v=d07f6657ac,head,YES
+Clinical Stories,script,js/analytics.js?v=12e5dbd6ec,body,no
+Clinical Stories,script,js/main.js?v=10d93c7ba6,body,no
+Clinical Stories,stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,YES
+Clinical Stories,stylesheet,css/global.css?v=1bad96baac,head,YES
+Clinical Stories,stylesheet,css/home.css?v=290f61413a,head,YES
+Clinical Stories,stylesheet,css/services.css?v=a06817d810,head,YES
+Contact,script,js/analytics.js?v=12e5dbd6ec,body,no
+Contact,script,js/main.js?v=10d93c7ba6,body,no
+Contact,stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,YES
+Contact,stylesheet,css/global.css?v=1bad96baac,head,YES
+Contact,stylesheet,css/home.css?v=290f61413a,head,YES
+Contact,stylesheet,css/contact.css?v=7990ec7c8b,head,YES
+Homepage (read-only),script,js/analytics.js?v=12e5dbd6ec,body,no
+Homepage (read-only),script,js/main.js?v=10d93c7ba6,body,no
+Homepage (read-only),stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,no
+Homepage (read-only),stylesheet,"https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",head,YES
+Homepage (read-only),stylesheet,css/global.css?v=1bad96baac,head,YES
+Homepage (read-only),stylesheet,css/home.css?v=290f61413a,head,YES

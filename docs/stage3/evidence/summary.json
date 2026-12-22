@@ -1,0 +1,118 @@
+{
+ "pages": 17,
+ "all_200": true,
+ "all_self_canonical": [],
+ "not_in_sitemap": [],
+ "noindex": [],
+ "jsonld_errors": [],
+ "faq_total_landing": 105,
+ "faq_not_visible": [],
+ "faq_answer_check": 0,
+ "internal_targets": 20,
+ "broken": [],
+ "redirecting": {},
+ "noncanonical_targets": [],
+ "equipment": {
+  "https://www.specialized-med.com/services/equipment/": [
+   301,
+   "https://www.specialized-med.com/services/equipment.html"
+  ],
+  "https://www.specialized-med.com/services/equipment": [
+   301,
+   "https://www.specialized-med.com/services/equipment.html"
+  ],
+  "http://www.specialized-med.com/services/equipment.html": [
+   301,
+   ""
+  ],
+  "https://specialized-med.com/services/equipment.html": [
+   301,
+   "https://www.specialized-med.com/services/equipment.html"
+  ]
+ },
+ "robots_disallow": [
+  "Disallow: /cgi-bin/\r",
+  "Disallow: /admin/\r",
+  "Disallow: /login/\r",
+  "Disallow: /tmp/\r"
+ ],
+ "imgs_missing_alt": [],
+ "render_blocking": [
+  [
+   "stylesheet",
+   "/css/chrome.css?v=d3b6c61ba8"
+  ],
+  [
+   "stylesheet",
+   "/css/equipment.css?v=d07f6657ac"
+  ],
+  [
+   "stylesheet",
+   "/css/faq.css?v=3e12437187"
+  ],
+  [
+   "stylesheet",
+   "/css/global.css?v=1bad96baac"
+  ],
+  [
+   "stylesheet",
+   "/css/home.css?v=290f61413a"
+  ],
+  [
+   "stylesheet",
+   "/css/landing-event.css?v=938be8634c"
+  ],
+  [
+   "stylesheet",
+   "/css/landing-holter.css?v=f11ba32ca9"
+  ],
+  [
+   "stylesheet",
+   "/css/landing-mct.css?v=c1a6e6070a"
+  ],
+  [
+   "stylesheet",
+   "/css/landing-pkg.css?v=c080a12784"
+  ],
+  [
+   "stylesheet",
+   "/css/landing-post-tavr.css?v=71f098b089"
+  ],
+  [
+   "stylesheet",
+   "/css/landing-spatch.css?v=a70c9f1f6e"
+  ],
+  [
+   "stylesheet",
+   "/css/services.css?v=a06817d810"
+  ],
+  [
+   "stylesheet",
+   "css/contact.css?v=7990ec7c8b"
+  ],
+  [
+   "stylesheet",
+   "css/faq.css?v=3e12437187"
+  ],
+  [
+   "stylesheet",
+   "css/global.css?v=1bad96baac"
+  ],
+  [
+   "stylesheet",
+   "css/home.css?v=290f61413a"
+  ],
+  [
+   "stylesheet",
+   "css/services.css?v=a06817d810"
+  ],
+  [
+   "stylesheet",
+   "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+  ],
+  [
+   "stylesheet",
+   "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+  ]
+ ]
+}
