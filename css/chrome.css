@@ -885,7 +885,8 @@ main .figma-container {
   }
 
   .figma-footer__social {
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
   }
 }
 

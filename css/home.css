@@ -4617,7 +4617,8 @@ video.figma-ecg__video {
   }
 
   .figma-footer__social {
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
   }
 }
 
