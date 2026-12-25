@@ -78,7 +78,7 @@
       "publisher": {
         "@id": "https://www.specialized-med.com/#organization"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-25",
       "author": {
         "@type": "Person",
         "name": "Steven M. Burns",
@@ -105,7 +105,12 @@
       },
       "breadcrumb": {
         "@id": "https://www.specialized-med.com/post-tavr-cardiac-monitoring.html#breadcrumb"
-      }
+      },
+      "image": [
+        {
+          "@id": "https://www.specialized-med.com/post-tavr-cardiac-monitoring.html#post-tavr-monitoring-example-image"
+        }
+      ]
     },
     {
       "@type": "Service",
@@ -231,6 +236,27 @@
           }
         }
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.specialized-med.com/post-tavr-cardiac-monitoring.html#post-tavr-monitoring-example-image",
+      "contentUrl": "https://www.specialized-med.com/images/landing/post-tavr-cardiac-monitoring-arrhythmia-alert-example.webp",
+      "url": "https://www.specialized-med.com/images/landing/post-tavr-cardiac-monitoring-arrhythmia-alert-example.webp",
+      "name": "Post-TAVR Monitoring Example - Arrhythmia detected at 4:55 AM. Physician notified at 5:07 AM.",
+      "caption": "Example of a reportable rhythm event identified during Post-TAVR monitoring. Physician notification followed monitoring workflow and provider protocol.",
+      "description": "De-identified ECG report example showing post-TAVR arrhythmia monitoring and physician notification workflow.",
+      "encodingFormat": "image/webp",
+      "width": 1024,
+      "height": 882,
+      "creditText": "Specialized Medical",
+      "copyrightNotice": "© Specialized Medical, LLC",
+      "creator": {
+        "@type": "Organization",
+        "name": "Specialized Medical"
+      },
+      "isPartOf": {
+        "@id": "https://www.specialized-med.com/post-tavr-cardiac-monitoring.html#webpage"
+      }
     }
   ]
 }
@@ -266,7 +292,7 @@
   <link rel="stylesheet" href="/css/chrome.css?v=7e8c1211fb">
   <link rel="stylesheet" href="/css/landing-mct.css?v=c1a6e6070a">
   <link rel="stylesheet" href="/css/faq.css?v=3e12437187">
-  <link rel="stylesheet" href="/css/landing-post-tavr.css?v=71f098b089">
+  <link rel="stylesheet" href="/css/landing-post-tavr.css?v=1c00f5bb2f">
   <link rel="canonical" href="https://www.specialized-med.com/post-tavr-cardiac-monitoring.html">
 </head>
 <body>
@@ -641,6 +667,19 @@
     </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- 09b Post-TAVR monitoring example (de-identified case) -->
+    <section class="landing-section tavr-case" id="post-tavr-monitoring-example" aria-labelledby="tavr-case-heading">
+      <div class="figma-container">
+        <h2 id="tavr-case-heading" class="landing-h2 tavr-case__heading">Post-TAVR Monitoring Example <span class="tavr-case__timeline"><span class="sr-only">&ndash; </span>Arrhythmia detected at <time datetime="04:55">4:55 AM</time>. Physician notified at <time datetime="05:07">5:07 AM</time>.</span></h2>
+        <figure class="tavr-case__figure">
+          <img src="/images/landing/post-tavr-cardiac-monitoring-arrhythmia-alert-example.webp?v=0e333fa302" alt="De-identified ECG report example showing post-TAVR arrhythmia monitoring and physician notification workflow." width="1024" height="882" loading="lazy" decoding="async">
+          <figcaption class="tavr-case__caption">Example of a reportable rhythm event identified during Post-TAVR monitoring. Physician notification followed monitoring workflow and provider protocol.</figcaption>
+        </figure>
+        <p class="tavr-case__note" role="note">De-identified example. Actual notification workflow, response time, and clinical action may vary by patient, provider protocol, and physician instructions.</p>
+        <p class="tavr-case__actions"><a class="figma-btn figma-btn--solid" href="post-tavr-cardiac-monitoring.html#cta-form" data-mct-track="tavr_case_cta">Discuss Post-TAVR Monitoring Support</a></p>
       </div>
     </section>
 

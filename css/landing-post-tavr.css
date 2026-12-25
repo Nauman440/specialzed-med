@@ -182,3 +182,57 @@
   color: #fff;
   text-decoration: underline;
 }
+
+/* Post-TAVR monitoring example (de-identified case, Stage 3A) */
+.tavr-case__heading {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.tavr-case__timeline {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.62em;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-red, #c9222f);
+}
+.tavr-case__figure {
+  max-width: 880px;
+  margin: 28px auto 0;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #e3e6ec;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(16, 24, 40, 0.06);
+}
+.tavr-case__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.tavr-case__caption {
+  margin: 12px 4px 2px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #344054;
+}
+.tavr-case__note {
+  max-width: 880px;
+  margin: 16px auto 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: #475467;
+}
+.tavr-case__actions {
+  max-width: 880px;
+  margin: 24px auto 0;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .tavr-case__figure { padding: 8px; }
+  .tavr-case__actions .figma-btn { width: 100%; }
+}
